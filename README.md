@@ -13,8 +13,5 @@ A simple calculator application built with C# and Windows Forms.
 - Windows Forms
 - Visual Studio
 
-## Screenshot
-(Add a screenshot here)
-
 ## Author
 - Tulin
